@@ -1,0 +1,74 @@
+{
+  "rows": 1319,
+  "prompt_tokens_min": 131072,
+  "prompt_tokens_max": 131072,
+  "common_prefix_tokens": 117966,
+  "common_prefix_fraction": 0.9000091552734375,
+  "unique_first_768_token_blocks": 1,
+  "tokenizer": "TikTokenTokenizer",
+  "chat_template": {
+    "role": "user",
+    "thinking": true,
+    "add_generation_prompt": true
+  },
+  "source": "GSM8K test split",
+  "order": "original test split order",
+  "test_jsonl_sha256": "42df47b4c27511b587c1e40e78aff128d5d4bbe58a3e97cc95d06ba6146c63b1",
+  "github_distribution": {
+    "format": "gzip-compressed JSONL shards",
+    "records": 1319,
+    "reassembled_file": "test.jsonl",
+    "reassembled_sha256": "42df47b4c27511b587c1e40e78aff128d5d4bbe58a3e97cc95d06ba6146c63b1",
+    "instructions": "Decompress each shard and concatenate their bytes in the listed order.",
+    "shards": [
+      {
+        "file": "test-0001.jsonl.gz",
+        "records": 180,
+        "size_bytes": 474545,
+        "sha256": "54df57e5615c2e964860b57764c4d1eab6cf462e345fd25b24049397d34226f8"
+      },
+      {
+        "file": "test-0002.jsonl.gz",
+        "records": 180,
+        "size_bytes": 472370,
+        "sha256": "2b07b2d5571a531f5d3fa80049bf4773944b628ae687132fd7a0a849079b7739"
+      },
+      {
+        "file": "test-0003.jsonl.gz",
+        "records": 180,
+        "size_bytes": 472795,
+        "sha256": "4d0d8104c87f6c988d0ee5924401a2d31ae04e62d025f6ec267db826bfffb331"
+      },
+      {
+        "file": "test-0004.jsonl.gz",
+        "records": 180,
+        "size_bytes": 473013,
+        "sha256": "20fa4cad26aeb5bc7ad3dde61bc382c72990e498125b2ca15d2f33ea45e94b40"
+      },
+      {
+        "file": "test-0005.jsonl.gz",
+        "records": 180,
+        "size_bytes": 474041,
+        "sha256": "28850ac10795adb8367a6ae92888bbd48d37d14e79b191ed7495b1203f6b3b28"
+      },
+      {
+        "file": "test-0006.jsonl.gz",
+        "records": 180,
+        "size_bytes": 478413,
+        "sha256": "0ba1a0ec70ab7f7b4a19cd863105a84d7a1956815e3ba08267684157a19c8b77"
+      },
+      {
+        "file": "test-0007.jsonl.gz",
+        "records": 180,
+        "size_bytes": 474006,
+        "sha256": "729d870630d83bf97f9d00a056810f5e0af72ea0c22afd1881dabad2a8d48735"
+      },
+      {
+        "file": "test-0008.jsonl.gz",
+        "records": 59,
+        "size_bytes": 155281,
+        "sha256": "626cc677510b3101221ff5725fddcc4ec31ffd2aa4f7909f166f35a98a6773a9"
+      }
+    ]
+  }
+}
