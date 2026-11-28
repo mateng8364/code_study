@@ -1,0 +1,17 @@
+{
+  "rows": 1319,
+  "prompt_tokens_min": 16384,
+  "prompt_tokens_max": 16384,
+  "common_prefix_tokens": 76,
+  "common_prefix_fraction": 0.004638671875,
+  "unique_first_768_token_blocks": 1319,
+  "tokenizer": "TikTokenTokenizer",
+  "chat_template": {
+    "role": "user",
+    "thinking": true,
+    "add_generation_prompt": true
+  },
+  "source": "GSM8K test split",
+  "order": "original test split order",
+  "test_jsonl_sha256": "5cfc07b7ace805a10a7b59347d57d28bd9920e06608736b9ba5232091f1c0473"
+}
