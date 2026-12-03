@@ -1,0 +1,26 @@
+deepseek 4.1 flash  遇到两个问题
+
+1. 设置关闭思考模式，且reasoning_effort设置为low，按照一下格式，测试官方api，出现回复异常的情况
+
+&#x20;      -H "Content-Type: application/json" \\\
+&#x20;   -d '{\
+&#x20;       "model": "dsv41",\
+&#x20;       "stream": false,\
+&#x20;       "messages": [\
+&#x20;           {\
+&#x20;               "role": "system",\
+&#x20;               "content": "you are a helpful assistant."\
+&#x20;           },\
+&#x20;           {\
+&#x20;               "role": "user",\
+&#x20;               "content": "你好"\
+&#x20;           }\
+&#x20;       ],\
+&#x20;       "max_completion_tokens": 1000,\
+&#x20;       "chat_template_kwargs": {"enable_thinking": false, "thinking": false},\
+&#x20;       "reasoning_effort": "low"\
+&#x20;   }'
+
+2. 开启思考模式，但是temperature设置不为1，比如0.7，出现回复必定打满输出上限的问题。
+
+如果发现这两个问题，我们应该到[https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/discussions?status=open&type=discussion&sort=recently-created ](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/discussions?status=open\&type=discussion\&sort=recently-created)反馈。你可以测试一下，如果确认，则在社区查看是否有提过讨论，如果没有，我们拟一份discussion
