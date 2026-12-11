@@ -1,0 +1,108 @@
+{
+  "rows": 1319,
+  "prompt_tokens_min": 131072,
+  "prompt_tokens_max": 131072,
+  "near_full_prefix": {
+    "start_index_inclusive": 500,
+    "end_index_exclusive": 600,
+    "common_prefix_tokens": 130928,
+    "common_prefix_fraction": 0.9989013671875,
+    "source_manifest": {
+      "rows": 100,
+      "source": "GSM8K-Kimi-K3.1-Pro-in16384-prefix0/test.jsonl",
+      "source_row_ordinal_start": 501,
+      "source_row_ordinal_end": 600,
+      "source_index_base": 0,
+      "source_start_index": 500,
+      "source_end_index_exclusive": 600,
+      "prompt_tokens_min": 131072,
+      "prompt_tokens_max": 131072,
+      "common_prefix_tokens": 130928,
+      "common_prefix_fraction": 0.9989013671875,
+      "tokenizer": "TikTokenTokenizer",
+      "chat_template": {
+        "role": "user",
+        "thinking": true,
+        "add_generation_prompt": true
+      },
+      "test_jsonl_sha256": "cb29a23fc02c509dfb87fabe09d551d00d2531461907457066f9628c3dc83d44"
+    }
+  },
+  "original_dataset": "GSM8K-Kimi-K3.1-Pro-in131072-prefix90",
+  "original_manifest": {
+    "rows": 1319,
+    "prompt_tokens_min": 131072,
+    "prompt_tokens_max": 131072,
+    "common_prefix_tokens": 117966,
+    "common_prefix_fraction": 0.9000091552734375,
+    "unique_first_768_token_blocks": 1,
+    "tokenizer": "TikTokenTokenizer",
+    "chat_template": {
+      "role": "user",
+      "thinking": true,
+      "add_generation_prompt": true
+    },
+    "source": "GSM8K test split",
+    "order": "original test split order",
+    "test_jsonl_sha256": "42df47b4c27511b587c1e40e78aff128d5d4bbe58a3e97cc95d06ba6146c63b1"
+  },
+  "unchanged_rows_sha256": "8130ff9663d1f78fcfacdc94000f6098713a9e901fb0c272c6dfa2a53471dca1",
+  "test_jsonl_sha256": "b64bfcce411540b9b774f4a4a53c364869efb401036ef070e20370ccc855d397",
+  "github_distribution": {
+    "format": "gzip-compressed JSONL shards",
+    "records": 1319,
+    "reassembled_file": "test.jsonl",
+    "reassembled_sha256": "b64bfcce411540b9b774f4a4a53c364869efb401036ef070e20370ccc855d397",
+    "instructions": "Decompress each shard and concatenate the resulting bytes in the listed order.",
+    "shards": [
+      {
+        "file": "test-0001.jsonl.gz",
+        "records": 180,
+        "size_bytes": 473890,
+        "sha256": "c170647b39cfd3ce52d4c821aa2985ec97415680c345aa93fb672b7bed6e316a"
+      },
+      {
+        "file": "test-0002.jsonl.gz",
+        "records": 180,
+        "size_bytes": 471795,
+        "sha256": "1797da4ef1e1b15c59e27a8b931954446f428cbb6568e39ccfd2560d50c4d901"
+      },
+      {
+        "file": "test-0003.jsonl.gz",
+        "records": 180,
+        "size_bytes": 466005,
+        "sha256": "235140276cb2136587b4c69a1dd27c36b4737c65307b9d34f698df2267ce6cab"
+      },
+      {
+        "file": "test-0004.jsonl.gz",
+        "records": 180,
+        "size_bytes": 462336,
+        "sha256": "b940cbc8a59c1a6f456b4ce6831778a01dfe9024aec0f5ea39fba0e57eb5741f"
+      },
+      {
+        "file": "test-0005.jsonl.gz",
+        "records": 180,
+        "size_bytes": 473420,
+        "sha256": "f81aba4801cc8293d0106bf476049b997fbe784795f1e6caf7d38d35f51082ad"
+      },
+      {
+        "file": "test-0006.jsonl.gz",
+        "records": 180,
+        "size_bytes": 477491,
+        "sha256": "329df992f1aa1ecaa85f8ed211af9638ab736d22c271c61540539f65140c3bc3"
+      },
+      {
+        "file": "test-0007.jsonl.gz",
+        "records": 180,
+        "size_bytes": 473232,
+        "sha256": "2aef007cb07c0f4c061addb9b97d8473c2b4e71454d4a84ff4ad9e20c53d44e6"
+      },
+      {
+        "file": "test-0008.jsonl.gz",
+        "records": 59,
+        "size_bytes": 155009,
+        "sha256": "49f97a87bd6ceca0f7cb778b6eae24e3ca9c0e4d4976cda8c1d3037957802174"
+      }
+    ]
+  }
+}
